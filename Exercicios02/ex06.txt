@@ -1,0 +1,22 @@
+string curso = Console.ReadLine();
+bool isento = bool.Parse(Console.ReadLine());
+double desconto = double.Parse(Console.ReadLine());
+
+double mensalidade = 0;
+
+if (curso == "SI") mensalidade = 550;
+else if (curso == "ADS") mensalidade = 750;
+else if (curso == "CS") mensalidade = 1150;
+else if (curso == "EC") mensalidade = 1300;
+else if (curso == "ES") mensalidade = 950;
+
+if (isento)
+{
+    mensalidade = 0;
+}
+else
+{
+    mensalidade -= mensalidade * (desconto / 100);
+}
+
+Console.WriteLine(mensalidade.ToString("F2"));

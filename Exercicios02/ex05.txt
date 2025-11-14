@@ -1,0 +1,16 @@
+double nota = double.Parse(Console.ReadLine());
+double corte = double.Parse(Console.ReadLine());
+double minima = double.Parse(Console.ReadLine());
+
+if (nota < corte)
+{
+    Console.WriteLine("Candidato não passou");
+}
+else if (nota >= minima)
+{
+    Console.WriteLine("Candidato aprovado");
+}
+else
+{
+    Console.WriteLine("Candidato está na lista de espera");
+}

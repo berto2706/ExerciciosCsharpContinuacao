@@ -1,0 +1,35 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa do cálculo de ingressos de cinema");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Tipo (Meia/Inteira): ");
+        string tipo = Console.ReadLine();
+
+        Console.Write("Quantidade: ");
+        int quantidade = Convert.ToInt32(Console.ReadLine());
+
+        double precoUnitario = 28.50;
+        double total = 0.0;
+
+        if (tipo == "Meia" || tipo == "meia")
+            total = (precoUnitario / 2.0) * quantidade;
+        else
+            total = precoUnitario * quantidade;
+
+        Console.WriteLine($"O total a pagar é R$ {total:F2}");
+    }
+}

@@ -1,0 +1,40 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa da média e situação do aluno");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Nota 1: ");
+        double n1 = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Nota 2: ");
+        double n2 = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Nota 3: ");
+        double n3 = Convert.ToDouble(Console.ReadLine());
+
+        double media = (n1 + n2 + n3) / 3.0;
+        string situacao;
+
+        if (media == 0.0) situacao = "Desistente";
+        else if (media >= 8.0) situacao = "Aprovado com Sucesso";
+        else if (media >= 6.0) situacao = "Aprovado";
+        else if (media >= 3.0) situacao = "Recuperação";
+        else situacao = "Reprovado";
+
+        Console.WriteLine($"A média do aluno é {media:F1}");
+        Console.WriteLine($"Situação: {situacao}");
+    }
+}

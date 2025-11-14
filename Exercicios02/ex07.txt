@@ -1,0 +1,24 @@
+int inteiras = int.Parse(Console.ReadLine());
+int meias = int.Parse(Console.ReadLine());
+string dia = Console.ReadLine();
+bool nacional = bool.Parse(Console.ReadLine());
+
+double preco = 28.50;
+double total = 0;
+
+if (nacional)
+{
+    preco = 5.0;
+    total = (inteiras + meias) * preco;
+}
+else if (dia == "quarta-feira")
+{
+    preco = 14.25;
+    total = (inteiras + meias) * preco;
+}
+else
+{
+    total = inteiras * preco + meias * (preco / 2);
+}
+
+Console.WriteLine($"O total a se pagar pelos ingressos é R$ {total}");

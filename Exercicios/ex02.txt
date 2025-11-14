@@ -1,0 +1,31 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa da ação do pedestre conforme semáforo");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Cor do semáforo: ");
+        string cor = Console.ReadLine();
+
+        string acao = "Farol Inoperante";
+
+        if (cor == "Vermelho" || cor == "vermelho")
+            acao = "Espere";
+        else if (cor == "Verde" || cor == "verde")
+            acao = "Atravesse";
+
+        Console.WriteLine(acao);
+    }
+}

@@ -1,0 +1,32 @@
+double a = double.Parse(Console.ReadLine());
+double b = double.Parse(Console.ReadLine());
+string op = Console.ReadLine();
+
+if (op == "Soma")
+{
+    Console.WriteLine("Resultado é " + (a + b));
+}
+else if (op == "Subtração")
+{
+    Console.WriteLine("Resultado é " + (a - b));
+}
+else if (op == "Multiplicação")
+{
+    Console.WriteLine("Resultado é " + (a * b));
+}
+else if (op == "Divisão")
+{
+    Console.WriteLine("Resultado é " + (a / b));
+}
+else if (op == "Resto da Divisão")
+{
+    Console.WriteLine("Resultado é " + (a % b));
+}
+else if (op == "Potência")
+{
+    Console.WriteLine("Resultado é " + Math.Pow(a, b));
+}
+else
+{
+    Console.WriteLine("Operação não suportada");
+}

@@ -1,0 +1,26 @@
+string cor1 = Console.ReadLine();
+string cor2 = Console.ReadLine();
+
+bool p1 = cor1 == "Vermelho" || cor1 == "Azul" || cor1 == "Amarelo";
+bool p2 = cor2 == "Vermelho" || cor2 == "Azul" || cor2 == "Amarelo";
+
+if (!p1 || !p2)
+{
+    Console.WriteLine("A combinação das cores é: Apenas cores primárias são aceitas");
+}
+else if (cor1 == cor2)
+{
+    Console.WriteLine("A combinação das cores é: " + cor1);
+}
+else if ((cor1 == "Vermelho" && cor2 == "Azul") || (cor1 == "Azul" && cor2 == "Vermelho"))
+{
+    Console.WriteLine("A combinação das cores é: Roxo");
+}
+else if ((cor1 == "Vermelho" && cor2 == "Amarelo") || (cor1 == "Amarelo" && cor2 == "Vermelho"))
+{
+    Console.WriteLine("A combinação das cores é: Laranja");
+}
+else
+{
+    Console.WriteLine("A combinação das cores é: Verde");
+}

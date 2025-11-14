@@ -1,0 +1,30 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa do orçamento familiar");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Total de ganhos: ");
+        double ganhos = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Total de gastos: ");
+        double gastos = Convert.ToDouble(Console.ReadLine());
+
+        if (ganhos >= gastos)
+            Console.WriteLine("Você está dentro do orçamento!");
+        else
+            Console.WriteLine("Você está fora do orçamento! Não gaste mais!");
+    }
+}

@@ -1,0 +1,38 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa do IMC");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Altura (m): ");
+        double altura = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Peso (kg): ");
+        double peso = Convert.ToDouble(Console.ReadLine());
+
+        double imc = peso / (altura * altura);
+        string classificacao;
+
+        if (imc >= 40.0) classificacao = "Obesidade Grau III";
+        else if (imc >= 35.0) classificacao = "Obesidade Grau II";
+        else if (imc >= 30.0) classificacao = "Obesidade Grau I";
+        else if (imc >= 25.0) classificacao = "Sobrepeso";
+        else if (imc >= 18.5) classificacao = "Peso Normal";
+        else classificacao = "Abaixo do Peso";
+
+        Console.WriteLine($"Seu IMC é {imc:F2}");
+        Console.WriteLine($"Sua classificação é {classificacao}");
+    }
+}

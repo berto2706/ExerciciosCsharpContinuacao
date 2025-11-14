@@ -1,0 +1,25 @@
+double ganhos = double.Parse(Console.ReadLine());
+double gastos = double.Parse(Console.ReadLine());
+
+double perc = gastos / ganhos * 100;
+
+if (gastos > ganhos)
+{
+    Console.WriteLine("Orçamento comprometido! Hora de rever seus gastos!");
+}
+else if (perc >= 81)
+{
+    Console.WriteLine("Cuidado, seu orçamento pode ficar comprometido!");
+}
+else if (perc >= 51)
+{
+    Console.WriteLine("Atenção, melhor conter os gastos!");
+}
+else if (perc >= 21)
+{
+    Console.WriteLine("Muito bem, seus gastos não ultrapassam metade dos ganhos!");
+}
+else
+{
+    Console.WriteLine("Parabéns, está gerenciando bem seu orçamento!");
+}

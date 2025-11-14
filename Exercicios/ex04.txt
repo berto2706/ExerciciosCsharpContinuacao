@@ -1,0 +1,31 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa do dia da semana por número");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Número do dia (0-6): ");
+        int dia = Convert.ToInt32(Console.ReadLine());
+
+        if (dia == 0) Console.WriteLine("Domingo");
+        else if (dia == 1) Console.WriteLine("Segunda-feira");
+        else if (dia == 2) Console.WriteLine("Terça-feira");
+        else if (dia == 3) Console.WriteLine("Quarta-feira");
+        else if (dia == 4) Console.WriteLine("Quinta-feira");
+        else if (dia == 5) Console.WriteLine("Sexta-feira");
+        else if (dia == 6) Console.WriteLine("Sábado");
+        else Console.WriteLine("Dia da semana inválido");
+    }
+}

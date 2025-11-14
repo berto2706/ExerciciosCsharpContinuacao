@@ -1,0 +1,32 @@
+using System;
+
+namespace CsharpExercicios;
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+        Calculo();
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("Programa de avaliação por temperatura");
+    }
+
+    public static void Calculo()
+    {
+        Console.Write("Temperatura (°C): ");
+        double temp = Convert.ToDouble(Console.ReadLine());
+
+        string situacao;
+
+        if (temp >= 41.0) situacao = "Hipertermia";
+        else if (temp >= 39.6) situacao = "Febre Alta";
+        else if (temp >= 37.6) situacao = "Febre";
+        else if (temp >= 36.0) situacao = "Normal";
+        else situacao = "Hipotermia";
+
+        Console.WriteLine($"A situação para sua temperatura é {situacao}");
+    }
+}
